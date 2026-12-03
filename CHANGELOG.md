@@ -1,13 +1,13 @@
 ## Unversioned
 
 ### Dependency Versions
-- **OpenApi:** 7.27.0
-- **Spotless** 8.11.0
-- **Sentry:** 6.23.0
-- **AWS SDK:** 2.57.10
+- **OpenApi:** 7.28.0
+- **Spotless** 8.12.0
+- **Sentry:** 6.28.0
+- **AWS SDK:** 2.59.15
 - **JUnit:** 6.1.3
 - **Lombok:** 1.18.48
-- **Jandex:** 3.6.0
+- **Jandex:** 3.6.1
 - **Jaxb:** 4.0.9
 - **Caffeine:** 3.3.1
 - **Wiremock:** 3.13.2
